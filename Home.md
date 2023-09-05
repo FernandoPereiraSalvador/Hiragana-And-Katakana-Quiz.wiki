@@ -13,3 +13,5 @@ Además de estos emocionantes modos de juego, los usuarios tienen la libertad de
 Pero eso no es todo. La aplicación también ofrece una función de seguimiento del progreso del jugador. Genera gráficos que muestran el avance del usuario a lo largo del tiempo y destacan las áreas en las que pueden necesitar mejorar. Esto fomenta la motivación y el aprendizaje constante.
 
 ¡Prepárate para sumergirte en el fascinante mundo de la escritura japonesa con el Hiragana y Katakana Quiz Game! Aprender nunca ha sido tan divertido.
+
+[Funcionamiento](Funcionamiento)
