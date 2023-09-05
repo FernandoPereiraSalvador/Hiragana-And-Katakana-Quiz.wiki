@@ -10,6 +10,6 @@ Pero eso no es todo. La aplicación también ofrece una función de seguimiento 
 
 ¡Prepárate para sumergirte en el fascinante mundo de la escritura japonesa con el Hiragana y Katakana Quiz Game! Aprender nunca ha sido tan divertido.
 
-## Guías
+# Guías
 - [Funcionamiento](Funcionamiento)
 - [Documentación](Documentación)
