@@ -13,3 +13,4 @@ Pero eso no es todo. La aplicación también ofrece una función de seguimiento 
 # Guías
 - [Funcionamiento](Funcionamiento)
 - [Documentación](Documentación)
+- [Compilar](Compilar)
