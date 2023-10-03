@@ -9,7 +9,7 @@ Si deseas compilar el proyecto por ti mismo, sigue estos pasos. Ten en cuenta qu
 3. Ejecuta el siguiente comando para compilar el proyecto:
 
 ```bash
-pyinstaller --add-data imagenes;imagenes --add-data datos;datos main.py
+pyinstaller --add-data "imagenes;imagenes" --add-data "datos;datos" main.py
 ```
 
 Este comando utilizará [PyInstaller](https://www.pyinstaller.org/) para crear un archivo ejecutable a partir de main.py. Asegúrate de que todas las imágenes y datos necesarios se encuentren en las carpetas imagenes y datos dentro de la carpeta raíz del proyecto.
