@@ -1,17 +1,17 @@
-### Compilar
+### Compile
 
-Si deseas compilar el proyecto por ti mismo, sigue estos pasos. Ten en cuenta que el proyecto ya está compilado y disponible como un archivo ejecutable (.exe) para su uso directo.
+If you wish to compile the project yourself, follow these steps. Note that the project is already compiled and available as an executable (.exe) file for direct use.
 
-1. Abre una terminal o línea de comandos.
+1. Open a terminal or command line.
 
-2. Navega hasta la carpeta raíz del proyecto donde se encuentra el archivo `main.py`.
+2. Navigate to the root folder of the project where the `main.py` file is located.
 
-3. Ejecuta el siguiente comando para compilar el proyecto:
+3. Run the following command to compile the project:
 
 ```bash
 pyinstaller --add-data "imagenes;imagenes" --add-data "datos;datos" main.py
 ```
 
-Este comando utilizará [PyInstaller](https://www.pyinstaller.org/) para crear un archivo ejecutable a partir de main.py. Asegúrate de que todas las imágenes y datos necesarios se encuentren en las carpetas imagenes y datos dentro de la carpeta raíz del proyecto.
+This command will use [PyInstaller](https://www.pyinstaller.org/) to create an executable file from main.py. Make sure that all necessary images and data are located in the images and data folders inside the root folder of the project.
 
-Una vez que se complete la compilación, encontrarás el archivo ejecutable en la carpeta dist dentro de la carpeta raíz del proyecto. Puedes ejecutar el programa desde allí.
+Once the compilation is complete, you will find the executable file in the dist folder inside the root folder of the project. You can run the program from there.
