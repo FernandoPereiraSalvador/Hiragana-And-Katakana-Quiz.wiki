@@ -1,16 +1,16 @@
-El Hiragana y Katakana Quiz es una emocionante aplicación diseñada para aprender los sistemas de escritura japonesa, Hiragana y Katakana, de una manera divertida e interactiva. Este juego ofrece dos modos de juego únicos:
+The Hiragana and Katakana Quiz is an exciting application designed to learn the Japanese writing systems, Hiragana and Katakana, in a fun and interactive way. This game offers two unique game modes:
 
-- **Japonés a Español:** En este modo, se presenta un carácter en japonés y desafía al jugador a ingresar su equivalente en español. Es una excelente manera de aprender la pronunciación y la correspondencia entre los caracteres japoneses y su significado en español.
+- **Japanese to English:** In this mode, a Japanese character is presented and challenges the player to enter its English equivalent. It is an excellent way to learn the pronunciation and correspondence between Japanese characters and their meaning in English.
 
-- **Español a Japonés:** En este modo, el jugador ve un carácter en español y debe seleccionar la opción correcta entre tres posibles en japonés. Esto ayuda a reforzar el reconocimiento visual y la traducción inversa de los caracteres.
+- **Spanish to Japanese:** In this mode, the player sees a character in Spanish and must select the correct option from three possible choices in Japanese. This helps to reinforce visual recognition and back translation of the characters.
 
-Además de estos emocionantes modos de juego, los usuarios tienen la libertad de elegir qué caracteres del alfabeto desean practicar, lo que permite una experiencia de aprendizaje altamente personalizada.
+In addition to these exciting game modes, users have the freedom to choose which characters of the alphabet they wish to practice, allowing for a highly personalized learning experience.
 
-Pero eso no es todo. La aplicación también ofrece una función de seguimiento del progreso del jugador. Genera gráficos que muestran el avance del usuario a lo largo del tiempo y destacan las áreas en las que pueden necesitar mejorar. Esto fomenta la motivación y el aprendizaje constante.
+But that's not all. The application also offers a player progress tracking feature. It generates graphs that show the user's progress over time and highlight areas where they may need to improve. This encourages motivation and constant learning.
 
-¡Prepárate para sumergirte en el fascinante mundo de la escritura japonesa con el Hiragana y Katakana Quiz Game! Aprender nunca ha sido tan divertido.
+Get ready to dive into the fascinating world of Japanese writing with the Hiragana and Katakana Quiz Game! Learning has never been so much fun.
 
-# Guías
-- [Funcionamiento](Funcionamiento)
-- [Documentación](Documentación)
-- [Compilar](Compilar)
+# Guides
+- [Operation](Funcionamiento)
+- [Documentation](Documentación)
+- [Compile](Compilar)
