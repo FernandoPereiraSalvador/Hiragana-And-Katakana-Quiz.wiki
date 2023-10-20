@@ -13,4 +13,4 @@ Get ready to dive into the fascinating world of Japanese writing with the Hiraga
 # Guides
 - [Operation](Funcionamiento)
 - [Documentation](Documentation)
-- [Compile](Compilar)
+- [Compile](Compile)
